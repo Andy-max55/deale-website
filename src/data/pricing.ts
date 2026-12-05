@@ -50,9 +50,7 @@ export const pricingPlans: PricingPlan[] = [
     subtitle: "Idéal pour digitaliser votre vitrine, booster vos avis Google et fidéliser vos clients.",
     targetAudience: "Commerces de proximité, artisans, salons, indépendants",
     setupFee: {
-      standardPrice: "290 €",
-      launchOfferPrice: "190 €",
-      launchLabel: "Offre lancement (-100 €)",
+      standardPrice: "650,80 €",
       description: "Frais d'installation & configuration clé en main (paiement unique)",
     },
     monthlyFee: {
@@ -85,9 +83,7 @@ export const pricingPlans: PricingPlan[] = [
     subtitle: "L'écosystème complet : Click & Collect 0 % commission, caisse, stocks, avis Google et gestion d'équipe.",
     targetAudience: "Restaurants, fast-foods, boulangeries, boutiques à fort flux & PME",
     setupFee: {
-      standardPrice: "590 €",
-      launchOfferPrice: "Dès 190 €",
-      launchLabel: "Offre pilote partenaires",
+      standardPrice: "780,99 €",
       description: "Déploiement complet sur site ou à distance + paramétrage catalogue & caisse",
     },
     monthlyFee: {
@@ -120,8 +116,7 @@ export const pricingPlans: PricingPlan[] = [
     subtitle: "Développement de votre propre logiciel SaaS, outil métier complexe ou automatisation IA de bout en bout.",
     targetAudience: "Créateurs de SaaS, PME multi-sites, réseaux de franchises & porteurs de projets",
     setupFee: {
-      standardPrice: "Sur devis",
-      launchOfferPrice: "Dès 1 200 €",
+      standardPrice: "1 000 €",
       launchLabel: "Selon périmètre fonctionnel",
       description: "Cadrage, architecture, design UI/UX et développement Full-Stack sur mesure",
     },

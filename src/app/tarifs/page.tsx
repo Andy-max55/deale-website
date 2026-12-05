@@ -22,7 +22,7 @@ import {
 export const metadata: Metadata = {
   title: "Tarifs & Packs — Installation Clé en Main & Maintenance Mensuelle",
   description:
-    "Transparence totale sur les prix Deale : Pack Essentiel (190 € + 49 €/mois), Pack Business (dès 190 € + 97 €/mois) et Sur Mesure (dès 1 200 €). 0 % commission.",
+    "Transparence totale sur les prix Deale : Pack Essentiel (650,80 € + 49 €/mois), Pack Business (780,99 € + 97 €/mois) et Sur Mesure (1 000 €). 0 % commission.",
   openGraph: {
     title: "Tarifs Deale — Zéro frais cachés, 0 % de commission sur vos ventes",
     description:
@@ -132,19 +132,19 @@ export default function TarifsPage() {
                   <th className="py-4 px-4 text-center text-xs font-heading font-bold uppercase tracking-wider w-1/5">
                     Pack Essentiel
                     <div className="text-[11px] font-normal text-slate-300 mt-0.5">
-                      190 € + 49 €/mois
+                      650,80 € + 49 €/mois
                     </div>
                   </th>
                   <th className="py-4 px-4 text-center text-xs font-heading font-bold uppercase tracking-wider bg-blue-600 w-1/5">
                     Pack Business
                     <div className="text-[11px] font-normal text-blue-100 mt-0.5">
-                      Dès 190 € + 97 €/mois
+                      780,99 € + 97 €/mois
                     </div>
                   </th>
                   <th className="py-4 px-4 text-center text-xs font-heading font-bold uppercase tracking-wider w-1/5">
                     Sur Mesure & SaaS
                     <div className="text-[11px] font-normal text-slate-300 mt-0.5">
-                      Dès 1 200 € + 300-800 €/m
+                      1 000 € + 300-800 €/m
                     </div>
                   </th>
                 </tr>

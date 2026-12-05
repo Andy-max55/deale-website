@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Deale — Transformez vos opérations manuelles en systèmes automatisés",
     description:
-      "Click & Collect 0 % commission, Avis Google NFC/QR, Gestion PME et création de SaaS sur mesure. Découvrez nos packs dès 190 €.",
+      "Click & Collect 0 % commission, Avis Google NFC/QR, Gestion PME et création de SaaS sur mesure. Découvrez nos packs dès 650,80 €.",
   },
 };
 

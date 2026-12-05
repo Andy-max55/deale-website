@@ -270,7 +270,7 @@ export function SolutionsCatalog() {
         <div className="mt-10 pt-8 border-t border-slate-800/80 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
           <div className="space-y-1">
             <p className="text-sm font-bold text-white">
-              Propriété intellectuelle 100 % cédée • Tarification dès 1 200 € + infogérance évolutive
+              Propriété intellectuelle 100 % cédée • Tarification dès 1 000 € + infogérance évolutive
             </p>
             <p className="text-xs text-slate-400">
               Nous signons un accord de confidentialité (NDA) dès le premier rendez-vous pour protéger votre concept.
